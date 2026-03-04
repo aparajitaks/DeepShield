@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+opencv-python-headless
+Pillow
+numpy
+scikit-learn
+streamlit
+tqdm
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+streamlit-webrtc
+av
+pandas
+plotly
